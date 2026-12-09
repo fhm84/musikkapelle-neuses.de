@@ -14,6 +14,8 @@ subtitle  = "*Treten Sie mit uns in Kontakt*"
 #post_url = "https://example.com/mailout" #default: formspree.io
 email = "info@musikkapelle-neuses.de"
 button_text = "Absenden" # defaults to theme default
+# Shown below the button
+privacy_note = "Ihre Angaben werden über den Dienst Formspree (USA) an uns übermittelt. Mehr dazu in unserer [Datenschutzerklärung](/privacy)."
 #netlify = false
 
 # Optional google captcha
@@ -52,6 +54,6 @@ button_text = "Absenden" # defaults to theme default
 
 [[fields.hidden]]
   name = "_next"
-  value = "http://www.musikkapelle-neuses.de/#contact"
+  value = "https://www.musikkapelle-neuses.de/#contact"
 
 +++
