@@ -2,7 +2,7 @@
 baseurl = "/"
 languageCode = "de-de"
 defaultContentLanguage = "de"
-title = "Musikkepalle Neuses e.V."
+title = "Musikkapelle Neuses e.V."
 theme = "syna"
 enableGitInfo = false
 version = "0.16.2"

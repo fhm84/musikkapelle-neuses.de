@@ -7,7 +7,7 @@ weight = 20
 align = "left"
 
 title = "Musikkapelle Neuses e.V."
-#subtitle = ""
+subtitle = "Angaben gemäß § 5 DDG"
 
 [asset]
   image = "logo.png"
